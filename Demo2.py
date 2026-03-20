@@ -13,3 +13,4 @@ for a in n1:
 
 resarr = np.concatenate((n1,n2))
 print("\nAfter Joining = ", resarr)
+ #dvd
