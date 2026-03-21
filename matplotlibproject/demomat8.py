@@ -5,6 +5,8 @@ a = np.arange(6)
 b = [2, 3, 5, 4, 6, 9]
 c = [5, 6, 9, 8, 7, 5]
 
+plt.bar(b,c)
+
 # Now plt.figure() will work because plt refers to matplotlib.pyplot
 fig = plt.figure()
 ax = plt.subplot()
